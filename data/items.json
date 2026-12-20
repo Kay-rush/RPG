@@ -1,0 +1,22 @@
+{
+  "wooden sword": {
+    "kind": "weapon",
+    "description": "A plain wooden sword.",
+    "damage": 3
+  },
+  "leather vest": {
+    "kind": "armor",
+    "description": "A simple leather vest.",
+    "defense": 1
+  },
+  "healing potion": {
+    "kind": "consumable",
+    "description": "A small vial of red liquid.",
+    "heal_amount": 20
+  },
+  "rusty key": {
+    "kind": "key",
+    "description": "An old iron key with spots of rust.",
+    "unlocks": "cellar door"
+  }
+}

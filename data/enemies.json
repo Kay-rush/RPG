@@ -1,0 +1,18 @@
+{
+  "rat": {
+    "description": "A large cellar rat.",
+    "hp": 8,
+    "attack": 2,
+    "defense": 0,
+    "loot": []
+  },
+  "goblin": {
+    "description": "A scrappy goblin.",
+    "hp": 15,
+    "attack": 4,
+    "defense": 1,
+    "loot": [
+      "healing potion"
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "cellar": {
+    "name": "Cellar",
+    "description": "A damp stone cellar.",
+    "exits": {
+      "north": "hall"
+    },
+    "items": [
+      "healing potion"
+    ]
+  },
+  "hall": {
+    "name": "Hall",
+    "description": "A quiet stone hall.",
+    "exits": {
+      "south": "cellar",
+      "east": "garden"
+    },
+    "items": [
+      "wooden sword",
+      "leather vest"
+    ],
+    "enemies": [
+      "rat"
+    ]
+  },
+  "garden": {
+    "name": "Garden",
+    "description": "An overgrown courtyard.",
+    "exits": {
+      "west": "hall"
+    },
+    "items": [
+      "rusty key"
+    ],
+    "enemies": [
+      "goblin"
+    ]
+  }
+}
